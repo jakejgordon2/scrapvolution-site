@@ -1,0 +1,31 @@
+# Scrapvolution
+
+> A free roguelike robot auto battler with no ads. Your bot does the fighting; you draft its upgrades mid-brawl. Coming soon to iPhone and Android.
+
+Official site: https://playscrapvolution.com/
+
+## Facts
+
+### What is Scrapvolution?
+
+Scrapvolution is a roguelike robot auto battler. Your robot drives and fights on its own, and you draft its upgrades while the brawl keeps going.
+
+### Is Scrapvolution free?
+
+Yes. Scrapvolution is free and has no ads.
+
+### What can I play it on?
+
+The iPhone and Android versions are coming soon.
+
+### Can I play with friends?
+
+Yes. Online rooms let you brawl with friends, and there are single-player modes too.
+
+### What modes are there?
+
+The Tinker Games campaign, the Pro League, Build & Brawl, Gauntlet, Quick Match and online rooms.
+
+### Do I control the robot?
+
+Your bot fights on its own. Your main job is the build. You can also hit boost or pick which rival it goes after, and some upgrades give you more moves.
